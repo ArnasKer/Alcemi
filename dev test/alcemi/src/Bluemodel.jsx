@@ -34,8 +34,6 @@ export default function Bluemodel({ isOpen, onClose }) {
         <button className="close-btn" onClick={onClose}>×</button>
         <h2>Hello, what are you looking for today?</h2>
         
-        <div className="ai-powered-text">AI powered search</div>
-        
         <div className="options">
           {options.map((opt) => (
             <button
